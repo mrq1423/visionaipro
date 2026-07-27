@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  font-family: "Inter", "Geist", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --bg-primary: #050608;
+  --bg-secondary: #0b0f1a;
+  --bg-tertiary: #0f172a;
+  --accent: #6d28d9;
+  --accent-secondary: #2563eb;
+  --success: #22c55e;
+  --error: #fb7185;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #10131d 0%, #050608 50%, #020204 100%);
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes glowPulse {
+  0%, 100% { box-shadow: 0 0 18px rgba(99,102,241,0.25), 0 0 50px rgba(37,99,235,0.15); }
+  50% { box-shadow: 0 0 24px rgba(99,102,241,0.4), 0 0 80px rgba(37,99,235,0.2); }
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
